@@ -26,7 +26,6 @@
     PS C:\> .\STIG-ID-WN11-AU-000500).ps1 
 #>
 
-# YOUR CODE GOES HERE
 
 
 # Configure Windows Application Event Log Maximum Size
